@@ -9,8 +9,8 @@ import (
 )
 
 const (
-	DefaultDataManagementAgentSocketPath = "/tmp/sub2api-datamanagement.sock"
-	LegacyBackupAgentSocketPath          = "/tmp/sub2api-backup.sock"
+	DefaultDataManagementAgentSocketPath = "/tmp/boft-datamanagement.sock"
+	LegacyBackupAgentSocketPath          = "/tmp/boft-backup.sock"
 
 	DataManagementDeprecatedReason         = "DATA_MANAGEMENT_DEPRECATED"
 	DataManagementAgentSocketMissingReason = "DATA_MANAGEMENT_AGENT_SOCKET_MISSING"

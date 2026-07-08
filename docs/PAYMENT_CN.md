@@ -1,6 +1,6 @@
 # 支付系统配置指南
 
-Sub2API 内置支付系统，支持用户自助充值，无需部署独立的支付服务。
+BOFT 内置支付系统，支持用户自助充值，无需部署独立的支付服务。
 
 ---
 
@@ -13,7 +13,7 @@ Sub2API 内置支付系统，支持用户自助充值，无需部署独立的支
 - [服务商实例管理](#服务商实例管理)
 - [Webhook 配置](#webhook-配置)
 - [支付流程](#支付流程)
-- [从 Sub2ApiPay 迁移](#从-sub2apipay-迁移)
+- [从 BOFT Pay 迁移](#从-boft-pay-迁移)
 
 ---
 
@@ -34,7 +34,7 @@ Sub2API 内置支付系统，支持用户自助充值，无需部署独立的支
 >
 > **兑换码服务商推荐**：如果你希望通过兑换码交付余额、套餐或人工审核后的卡密发放，可以考虑以下服务商：
 >
-> - **联动小铺** — [联动小铺](https://www.ldxp.cn/merchant/register?invite_token=boft)（`https://www.ldxp.cn/merchant/register?invite_token=boft`）：适合搭配 Sub2API 的兑换码功能使用，可用于商品上架、订单管理、卡密/兑换码发放与售后处理。适合“先下单、后发码”或通过兑换码交付余额与套餐的场景。
+> - **联动小铺** — [联动小铺](https://www.ldxp.cn/merchant/register?invite_token=boft)（`https://www.ldxp.cn/merchant/register?invite_token=boft`）：适合搭配 BOFT 充值中的兑换码功能使用，可用于商品上架、订单管理、卡密/兑换码发放与售后处理。适合“先下单、后发码”或通过兑换码交付余额与套餐的场景。
 >
 > 支付渠道的安全性、稳定性及合规性请自行鉴别，本项目不对任何第三方支付服务商做担保或背书。
 
@@ -265,26 +265,26 @@ Sub2API 内置支付系统，支持用户自助充值，无需部署独立的支
 
 ---
 
-## 从 Sub2ApiPay 迁移
+## 从 BOFT Pay 迁移
 
-如果你之前使用 [Sub2ApiPay](https://github.com/touwaeriol/sub2apipay) 作为外部支付系统，现在可以迁移到内置支付：
+如果你之前使用 [BOFT Pay](https://github.com/touwaeriol/sub2apipay) 作为外部支付系统，现在可以迁移到内置支付：
 
 ### 主要差异
 
-| 对比项 | Sub2ApiPay | 内置支付 |
+| 对比项 | BOFT Pay | 内置支付 |
 |--------|-----------|---------|
-| 部署方式 | 独立服务（Next.js + PostgreSQL） | 内置于 Sub2API，无需额外部署 |
+| 部署方式 | 独立服务（Next.js + PostgreSQL） | 内置于 BOFT，无需额外部署 |
 | 支付方式 | EasyPay、支付宝、微信、Stripe | 相同 |
-| 配置方式 | 环境变量 + 独立管理后台 | Sub2API 管理后台内统一配置 |
+| 配置方式 | 环境变量 + 独立管理后台 | BOFT 管理后台内统一配置 |
 | 充值对接 | 通过 Admin API 回调 | 内部直接处理，更可靠 |
 | 订阅套餐 | 支持 | 暂不支持（计划中） |
-| 订单管理 | 独立管理界面 | 集成在 Sub2API 管理后台 |
+| 订单管理 | 独立管理界面 | 集成在 BOFT 管理后台 |
 
 ### 迁移步骤
 
-1. 在 Sub2API 管理后台启用支付并配置服务商（使用相同的支付凭证）
-2. 更新 Webhook 回调地址为 Sub2API 的回调地址
+1. 在 BOFT 管理后台启用支付并配置服务商（使用相同的支付凭证）
+2. 更新 Webhook 回调地址为 BOFT 的回调地址
 3. 确认新订单通过内置支付正常处理
-4. 停用 Sub2ApiPay 服务
+4. 停用 BOFT Pay 服务
 
-> **注意**：Sub2ApiPay 中的历史订单数据不会自动迁移。建议保留 Sub2ApiPay 一段时间以便查询历史记录。
+> **注意**：BOFT Pay 中的历史订单数据不会自动迁移。建议保留 BOFT Pay 一段时间以便查询历史记录。

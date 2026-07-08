@@ -1,0 +1,7 @@
+interface:
+  display_name: "BOFT Admin"
+  short_description: "Manage BOFT admin accounts and settings"
+  default_prompt: "Use $boft-admin to inspect and manage BOFT backend accounts safely."
+
+policy:
+  allow_implicit_invocation: true

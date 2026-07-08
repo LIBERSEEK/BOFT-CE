@@ -18,10 +18,12 @@ import (
 )
 
 const (
-	dataType       = "sub2api-data"
-	legacyDataType = "sub2api-bundle"
-	dataVersion    = 1
-	dataPageCap    = 1000
+	dataType            = "boft-data"
+	legacyDataType      = "boft-bundle"
+	legacySub2APIData   = "sub2api-data"
+	legacySub2APIBundle = "sub2api-bundle"
+	dataVersion         = 1
+	dataPageCap         = 1000
 )
 
 type DataPayload struct {
@@ -635,7 +637,11 @@ func parseIncludeProxies(c *gin.Context) (bool, error) {
 }
 
 func validateDataHeader(payload DataPayload) error {
-	if payload.Type != "" && payload.Type != dataType && payload.Type != legacyDataType {
+	if payload.Type != "" &&
+		payload.Type != dataType &&
+		payload.Type != legacyDataType &&
+		payload.Type != legacySub2APIData &&
+		payload.Type != legacySub2APIBundle {
 		return fmt.Errorf("unsupported data type: %s", payload.Type)
 	}
 	if payload.Version != 0 && payload.Version != dataVersion {

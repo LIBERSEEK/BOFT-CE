@@ -1,6 +1,6 @@
 # Payment System Configuration Guide
 
-Sub2API has a built-in payment system that enables user self-service top-up without deploying a separate payment service.
+BOFT has a built-in payment system that enables user self-service top-up without deploying a separate payment service.
 
 ---
 
@@ -13,7 +13,7 @@ Sub2API has a built-in payment system that enables user self-service top-up with
 - [Provider Instance Management](#provider-instance-management)
 - [Webhook Configuration](#webhook-configuration)
 - [Payment Flow](#payment-flow)
-- [Migrating from Sub2ApiPay](#migrating-from-sub2apipay)
+- [Migrating from BOFT Pay](#migrating-from-boft-pay)
 
 ---
 
@@ -34,7 +34,7 @@ Sub2API has a built-in payment system that enables user self-service top-up with
 >
 > **Redeem Code Provider Recommendation**: If you plan to deliver balance, plans, or manually reviewed digital goods through redeem codes, consider the following provider:
 >
-> - **LianDong Xiaopu** — [LianDong Xiaopu](https://www.ldxp.cn/merchant/register?invite_token=boft) (`https://www.ldxp.cn/merchant/register?invite_token=boft`): works well with Sub2API's redeem code workflow for product listing, order management, code delivery, and after-sales handling. It is a practical choice for scenarios such as "order first, issue code later" or fulfilling balance and plans via redeem codes.
+> - **LianDong Xiaopu** — [LianDong Xiaopu](https://www.ldxp.cn/merchant/register?invite_token=boft) (`https://www.ldxp.cn/merchant/register?invite_token=boft`): works well with BOFT's redeem code workflow for product listing, order management, code delivery, and after-sales handling. It is a practical choice for scenarios such as "order first, issue code later" or fulfilling balance and plans via redeem codes.
 >
 > Please evaluate the security, reliability, and compliance of any third-party payment provider on your own — this project does not endorse or guarantee any of them.
 
@@ -265,26 +265,26 @@ User selects amount and payment method
 
 ---
 
-## Migrating from Sub2ApiPay
+## Migrating from BOFT Pay
 
-If you previously used [Sub2ApiPay](https://github.com/touwaeriol/sub2apipay) as an external payment system, you can migrate to the built-in payment system:
+If you previously used [BOFT Pay](https://github.com/touwaeriol/sub2apipay) as an external payment system, you can migrate to the built-in payment system:
 
 ### Key Differences
 
-| Aspect | Sub2ApiPay | Built-in Payment |
+| Aspect | BOFT Pay | Built-in Payment |
 |--------|-----------|-----------------|
-| Deployment | Separate service (Next.js + PostgreSQL) | Built into Sub2API, no extra deployment |
+| Deployment | Separate service (Next.js + PostgreSQL) | Built into BOFT, no extra deployment |
 | Payment Methods | EasyPay, Alipay, WeChat, Stripe | Same |
-| Configuration | Environment variables + separate admin UI | Unified in Sub2API admin dashboard |
+| Configuration | Environment variables + separate admin UI | Unified in BOFT admin dashboard |
 | Top-up Integration | Via Admin API callback | Internal processing, more reliable |
 | Subscription Plans | Supported | Not yet (planned) |
-| Order Management | Separate admin interface | Integrated in Sub2API admin dashboard |
+| Order Management | Separate admin interface | Integrated in BOFT admin dashboard |
 
 ### Migration Steps
 
-1. Enable payment in Sub2API admin dashboard and configure providers (use the same payment credentials)
-2. Update webhook callback URLs to Sub2API's callback endpoints
+1. Enable payment in BOFT admin dashboard and configure providers (use the same payment credentials)
+2. Update webhook callback URLs to BOFT's callback endpoints
 3. Verify that new orders are processed correctly via built-in payment
-4. Decommission the Sub2ApiPay service
+4. Decommission the BOFT Pay service
 
-> **Note**: Historical order data from Sub2ApiPay will not be automatically migrated. Keep Sub2ApiPay running for a while to access historical records.
+> **Note**: Historical order data from BOFT Pay will not be automatically migrated. Keep BOFT Pay running for a while to access historical records.
