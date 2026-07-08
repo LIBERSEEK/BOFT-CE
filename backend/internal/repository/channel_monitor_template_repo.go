@@ -5,10 +5,10 @@ import (
 	"database/sql"
 	"fmt"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/channelmonitor"
-	"github.com/Wei-Shaw/sub2api/ent/channelmonitorrequesttemplate"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/channelmonitor"
+	"github.com/LiberSeek/BOFT/ent/channelmonitorrequesttemplate"
+	"github.com/LiberSeek/BOFT/internal/service"
 )
 
 // channelMonitorRequestTemplateRepository 实现 service.ChannelMonitorRequestTemplateRepository。

@@ -6,8 +6,8 @@ import (
 	"errors"
 	"strings"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
 	"github.com/lib/pq"
 )
 

@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
 	"github.com/stretchr/testify/require"
 )
 

@@ -9,11 +9,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/oauth"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/proxyurl"
-	"github.com/Wei-Shaw/sub2api/internal/service"
-	"github.com/Wei-Shaw/sub2api/internal/util/logredact"
+	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT/internal/pkg/oauth"
+	"github.com/LiberSeek/BOFT/internal/pkg/proxyurl"
+	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT/internal/util/logredact"
 
 	"github.com/imroc/req/v3"
 )

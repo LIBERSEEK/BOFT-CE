@@ -6,9 +6,9 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/geminicli"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT/internal/pkg/geminicli"
+	"github.com/LiberSeek/BOFT/internal/service"
 
 	"github.com/imroc/req/v3"
 )

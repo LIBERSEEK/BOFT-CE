@@ -10,13 +10,13 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	dbuser "github.com/Wei-Shaw/sub2api/ent/user"
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/oauth"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/response"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	dbuser "github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT/internal/config"
+	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT/internal/pkg/oauth"
+	"github.com/LiberSeek/BOFT/internal/pkg/response"
+	"github.com/LiberSeek/BOFT/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

@@ -7,8 +7,8 @@ import (
 
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
-	"github.com/Wei-Shaw/sub2api/ent/accountgroup"
-	"github.com/Wei-Shaw/sub2api/ent/predicate"
+	"github.com/LiberSeek/BOFT/ent/accountgroup"
+	"github.com/LiberSeek/BOFT/ent/predicate"
 )
 
 // AccountGroupDelete is the builder for deleting a AccountGroup entity.

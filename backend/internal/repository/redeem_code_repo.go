@@ -5,11 +5,11 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/redeemcode"
-	"github.com/Wei-Shaw/sub2api/ent/user"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/redeemcode"
+	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT/internal/service"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

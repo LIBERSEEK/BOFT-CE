@@ -7,11 +7,11 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/enttest"
-	dbusagecleanuptask "github.com/Wei-Shaw/sub2api/ent/usagecleanuptask"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/enttest"
+	dbusagecleanuptask "github.com/LiberSeek/BOFT/ent/usagecleanuptask"
+	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT/internal/service"
 	"github.com/stretchr/testify/require"
 
 	"entgo.io/ent/dialect"

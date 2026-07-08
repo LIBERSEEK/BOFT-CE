@@ -7,15 +7,15 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/antigravity"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/claude"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/geminicli"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/openai"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/xai"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT/internal/pkg/claude"
+	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT/internal/pkg/geminicli"
+	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT/internal/pkg/openai"
+	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT/internal/pkg/xai"
 )
 
 // Group management implementations

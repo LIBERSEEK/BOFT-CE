@@ -4,11 +4,11 @@ import (
 	"context"
 	"strings"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/promocode"
-	"github.com/Wei-Shaw/sub2api/ent/promocodeusage"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/pagination"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/promocode"
+	"github.com/LiberSeek/BOFT/ent/promocodeusage"
+	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT/internal/service"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

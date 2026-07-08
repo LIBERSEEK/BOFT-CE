@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/paymentauditlog"
-	"github.com/Wei-Shaw/sub2api/ent/paymentorder"
-	"github.com/Wei-Shaw/sub2api/internal/payment"
-	infraerrors "github.com/Wei-Shaw/sub2api/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT/ent/paymentorder"
+	"github.com/LiberSeek/BOFT/internal/payment"
+	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
 )
 
 // --- Cancel & Expire ---

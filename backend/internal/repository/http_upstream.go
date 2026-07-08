@@ -21,12 +21,12 @@ import (
 	"github.com/andybalholm/brotli"
 	"github.com/klauspost/compress/zstd"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/proxyurl"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/proxyutil"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/tlsfingerprint"
-	"github.com/Wei-Shaw/sub2api/internal/service"
-	"github.com/Wei-Shaw/sub2api/internal/util/urlvalidator"
+	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT/internal/pkg/proxyurl"
+	"github.com/LiberSeek/BOFT/internal/pkg/proxyutil"
+	"github.com/LiberSeek/BOFT/internal/pkg/tlsfingerprint"
+	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT/internal/util/urlvalidator"
 )
 
 // 默认配置常量

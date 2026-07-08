@@ -9,8 +9,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/Wei-Shaw/sub2api/internal/config"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT/internal/service"
 )
 
 // AESEncryptor implements SecretEncryptor using AES-256-GCM

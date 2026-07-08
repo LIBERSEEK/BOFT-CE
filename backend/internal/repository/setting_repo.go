@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/setting"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/setting"
+	"github.com/LiberSeek/BOFT/internal/service"
 )
 
 type settingRepository struct {

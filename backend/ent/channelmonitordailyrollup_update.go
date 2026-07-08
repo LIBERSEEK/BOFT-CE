@@ -11,9 +11,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/Wei-Shaw/sub2api/ent/channelmonitor"
-	"github.com/Wei-Shaw/sub2api/ent/channelmonitordailyrollup"
-	"github.com/Wei-Shaw/sub2api/ent/predicate"
+	"github.com/LiberSeek/BOFT/ent/channelmonitor"
+	"github.com/LiberSeek/BOFT/ent/channelmonitordailyrollup"
+	"github.com/LiberSeek/BOFT/ent/predicate"
 )
 
 // ChannelMonitorDailyRollupUpdate is the builder for updating ChannelMonitorDailyRollup entities.

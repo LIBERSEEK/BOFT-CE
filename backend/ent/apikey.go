@@ -10,9 +10,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/Wei-Shaw/sub2api/ent/apikey"
-	"github.com/Wei-Shaw/sub2api/ent/group"
-	"github.com/Wei-Shaw/sub2api/ent/user"
+	"github.com/LiberSeek/BOFT/ent/apikey"
+	"github.com/LiberSeek/BOFT/ent/group"
+	"github.com/LiberSeek/BOFT/ent/user"
 )
 
 // APIKey is the model entity for the APIKey schema.

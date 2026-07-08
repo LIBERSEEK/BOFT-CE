@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/timezone"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/usagestats"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT/internal/service"
 	"github.com/lib/pq"
 	"golang.org/x/sync/errgroup"
 )

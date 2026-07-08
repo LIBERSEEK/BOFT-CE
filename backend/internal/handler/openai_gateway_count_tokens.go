@@ -5,10 +5,10 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/domain"
-	pkghttputil "github.com/Wei-Shaw/sub2api/internal/pkg/httputil"
-	middleware2 "github.com/Wei-Shaw/sub2api/internal/server/middleware"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/internal/domain"
+	pkghttputil "github.com/LiberSeek/BOFT/internal/pkg/httputil"
+	middleware2 "github.com/LiberSeek/BOFT/internal/server/middleware"
+	"github.com/LiberSeek/BOFT/internal/service"
 
 	"github.com/gin-gonic/gin"
 	"go.uber.org/zap"

@@ -10,10 +10,10 @@ import (
 	"sync"
 	"testing"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/enttest"
-	"github.com/Wei-Shaw/sub2api/ent/securitysecret"
-	"github.com/Wei-Shaw/sub2api/internal/config"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/enttest"
+	"github.com/LiberSeek/BOFT/ent/securitysecret"
+	"github.com/LiberSeek/BOFT/internal/config"
 	"github.com/stretchr/testify/require"
 
 	"entgo.io/ent/dialect"

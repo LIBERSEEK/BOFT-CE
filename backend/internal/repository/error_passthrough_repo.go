@@ -3,10 +3,10 @@ package repository
 import (
 	"context"
 
-	"github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/errorpassthroughrule"
-	"github.com/Wei-Shaw/sub2api/internal/model"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/errorpassthroughrule"
+	"github.com/LiberSeek/BOFT/internal/model"
+	"github.com/LiberSeek/BOFT/internal/service"
 )
 
 type errorPassthroughRepository struct {

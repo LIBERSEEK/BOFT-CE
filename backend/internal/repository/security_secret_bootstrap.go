@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/securitysecret"
-	"github.com/Wei-Shaw/sub2api/internal/config"
+	"github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/securitysecret"
+	"github.com/LiberSeek/BOFT/internal/config"
 )
 
 const (

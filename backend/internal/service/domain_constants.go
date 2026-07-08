@@ -3,7 +3,7 @@ package service
 import (
 	"fmt"
 
-	"github.com/Wei-Shaw/sub2api/internal/domain"
+	"github.com/LiberSeek/BOFT/internal/domain"
 )
 
 // Status constants

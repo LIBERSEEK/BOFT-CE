@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/internal/service"
 )
 
 func TestBuildOpsErrorLogsWhere_UserScopedFilters(t *testing.T) {

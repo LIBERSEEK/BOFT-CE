@@ -12,9 +12,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/Wei-Shaw/sub2api/ent/paymentorder"
-	"github.com/Wei-Shaw/sub2api/ent/predicate"
-	"github.com/Wei-Shaw/sub2api/ent/user"
+	"github.com/LiberSeek/BOFT/ent/paymentorder"
+	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT/ent/user"
 )
 
 // PaymentOrderQuery is the builder for querying PaymentOrder entities.

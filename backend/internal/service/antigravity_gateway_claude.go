@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/internal/pkg/antigravity"
-	"github.com/Wei-Shaw/sub2api/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT/internal/pkg/logger"
 	"github.com/gin-gonic/gin"
 )
 

@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Wei-Shaw/sub2api/ent/group"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	"github.com/LiberSeek/BOFT/ent/group"
+	"github.com/LiberSeek/BOFT/internal/service"
 	"github.com/stretchr/testify/require"
 )
 

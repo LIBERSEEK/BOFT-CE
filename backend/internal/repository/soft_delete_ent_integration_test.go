@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/Wei-Shaw/sub2api/ent"
-	"github.com/Wei-Shaw/sub2api/ent/apikey"
-	"github.com/Wei-Shaw/sub2api/ent/schema/mixins"
-	"github.com/Wei-Shaw/sub2api/ent/usersubscription"
-	"github.com/Wei-Shaw/sub2api/internal/service"
+	dbent "github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT/ent/apikey"
+	"github.com/LiberSeek/BOFT/ent/schema/mixins"
+	"github.com/LiberSeek/BOFT/ent/usersubscription"
+	"github.com/LiberSeek/BOFT/internal/service"
 	"github.com/stretchr/testify/require"
 )
 
