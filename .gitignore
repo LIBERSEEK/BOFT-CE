@@ -130,9 +130,13 @@ deploy/docker-compose.override.yml
 .gocache/
 vite.config.js
 docs/*
-!docs/PAYMENT.md
-!docs/PAYMENT_CN.md
-!docs/ADMIN_PAYMENT_INTEGRATION_API.md
+!docs/payment/
+!docs/payment/PAYMENT.md
+!docs/payment/PAYMENT_CN.md
+!docs/payment/ADMIN_PAYMENT_INTEGRATION_API.md
+!docs/email/
+!docs/email/EMAIL.md
+!docs/email/EMAIL_CN.md
 !docs/legal/
 !docs/legal/*.md
 .serena/
