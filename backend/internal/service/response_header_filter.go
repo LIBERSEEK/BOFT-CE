@@ -1,8 +1,8 @@
 package service
 
 import (
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/util/responseheaders"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/util/responseheaders"
 )
 
 func compileResponseHeaderFilter(cfg *config.Config) *responseheaders.CompiledHeaderFilter {

@@ -14,13 +14,13 @@ import (
 
 	"entgo.io/ent/dialect"
 	entsql "entgo.io/ent/dialect/sql"
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/authidentitychannel"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	dbpredicate "github.com/LiberSeek/BOFT/ent/predicate"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentitychannel"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	dbpredicate "github.com/LiberSeek/BOFT-CE/ent/predicate"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 var (

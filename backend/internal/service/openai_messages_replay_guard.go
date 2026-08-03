@@ -3,7 +3,7 @@ package service
 import (
 	"encoding/json"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/apicompat"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/apicompat"
 )
 
 const openAICompatAnthropicReplayMaxTailMessages = 12

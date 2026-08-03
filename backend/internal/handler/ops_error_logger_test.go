@@ -6,8 +6,8 @@ import (
 	"sync"
 	"testing"
 
-	middleware2 "github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	middleware2 "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/require"
 )

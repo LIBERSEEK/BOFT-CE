@@ -5,7 +5,7 @@ package service
 import (
 	"bytes"
 	"context"
-	"github.com/LiberSeek/BOFT/internal/pkg/tlsfingerprint"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/tlsfingerprint"
 	"github.com/stretchr/testify/require"
 	"io"
 	"net/http"

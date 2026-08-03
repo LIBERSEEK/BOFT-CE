@@ -3,7 +3,7 @@ package provider
 import (
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 )
 
 // CreateProvider creates a Provider from a provider key, instance ID and decrypted config.

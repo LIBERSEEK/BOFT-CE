@@ -6,10 +6,10 @@ import (
 	"log/slog"
 	"strings"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentorder"
-	"github.com/LiberSeek/BOFT/ent/paymentproviderinstance"
-	"github.com/LiberSeek/BOFT/internal/payment"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentorder"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentproviderinstance"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 )
 
 // GetWebhookProvider returns the provider instance that should verify a webhook.

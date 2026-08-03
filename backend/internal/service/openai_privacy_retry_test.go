@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 	"github.com/imroc/req/v3"
 	"github.com/stretchr/testify/require"
 )

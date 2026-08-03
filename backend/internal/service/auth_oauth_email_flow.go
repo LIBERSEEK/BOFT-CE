@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/redeemcode"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/redeemcode"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 func normalizeOAuthSignupSource(signupSource string) string {

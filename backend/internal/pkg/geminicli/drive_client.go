@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/httpclient"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/httpclient"
 )
 
 // DriveStorageInfo represents Google Drive storage quota information

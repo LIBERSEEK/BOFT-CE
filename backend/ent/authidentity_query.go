@@ -13,11 +13,11 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/authidentitychannel"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	"github.com/LiberSeek/BOFT/ent/predicate"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentitychannel"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // AuthIdentityQuery is the builder for querying AuthIdentity entities.

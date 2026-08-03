@@ -10,12 +10,12 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/authidentitychannel"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentitychannel"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 )
 
 // User management implementations

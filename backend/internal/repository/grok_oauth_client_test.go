@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 	"github.com/stretchr/testify/require"
 )
 

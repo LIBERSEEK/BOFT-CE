@@ -6,8 +6,8 @@ import (
 	"io"
 	"os/exec"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 // PgDumper implements service.DBDumper using pg_dump/psql

@@ -3,10 +3,10 @@ package repository
 import (
 	"context"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/userattributedefinition"
-	"github.com/LiberSeek/BOFT/ent/userattributevalue"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/userattributedefinition"
+	"github.com/LiberSeek/BOFT-CE/ent/userattributevalue"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 // UserAttributeDefinitionRepository implementation

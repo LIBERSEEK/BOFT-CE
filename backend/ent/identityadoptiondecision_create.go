@@ -11,9 +11,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	"github.com/LiberSeek/BOFT/ent/pendingauthsession"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	"github.com/LiberSeek/BOFT-CE/ent/pendingauthsession"
 )
 
 // IdentityAdoptionDecisionCreate is the builder for creating a IdentityAdoptionDecision entity.

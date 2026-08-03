@@ -9,9 +9,9 @@ import (
 	"sync"
 	"testing"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 
 	"entgo.io/ent/dialect"

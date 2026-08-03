@@ -3,7 +3,7 @@ package service
 import (
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 )
 
 const (

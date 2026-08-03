@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 	"github.com/google/uuid"
 	"github.com/shopspring/decimal"
 )

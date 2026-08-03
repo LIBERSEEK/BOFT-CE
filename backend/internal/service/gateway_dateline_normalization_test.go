@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/anthropicfp"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/anthropicfp"
 	"github.com/stretchr/testify/require"
 )
 

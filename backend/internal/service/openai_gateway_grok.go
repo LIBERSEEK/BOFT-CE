@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/apicompat"
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/apicompat"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 	"github.com/gin-gonic/gin"
 	"github.com/tidwall/gjson"
 	"github.com/tidwall/sjson"

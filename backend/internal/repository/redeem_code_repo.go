@@ -5,11 +5,11 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/redeemcode"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/redeemcode"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

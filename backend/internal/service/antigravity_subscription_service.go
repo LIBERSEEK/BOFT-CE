@@ -3,7 +3,7 @@ package service
 import (
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/antigravity"
 )
 
 const antigravitySubscriptionAbnormal = "abnormal"

@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 type User struct {

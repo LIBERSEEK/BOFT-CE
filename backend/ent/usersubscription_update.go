@@ -11,11 +11,11 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/group"
-	"github.com/LiberSeek/BOFT/ent/predicate"
-	"github.com/LiberSeek/BOFT/ent/usagelog"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/ent/usersubscription"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/usagelog"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/usersubscription"
 )
 
 // UserSubscriptionUpdate is the builder for updating UserSubscription entities.

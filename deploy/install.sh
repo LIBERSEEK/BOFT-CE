@@ -2,7 +2,7 @@
 #
 # BOFT Installation Script
 # BOFT 安装脚本
-# Usage: curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | bash
+# Usage: curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | bash
 #
 
 set -e
@@ -31,7 +31,7 @@ CYAN='\033[0;36m'
 NC='\033[0m' # No Color
 
 # Configuration
-GITHUB_REPO="LiberSeek/BOFT"
+GITHUB_REPO="LiberSeek/BOFT-CE"
 INSTALL_DIR="/opt/boft"
 SERVICE_NAME="boft"
 SERVICE_USER="boft"
@@ -670,7 +670,7 @@ install_service() {
     cat > /etc/systemd/system/boft.service << EOF
 [Unit]
 Description=BOFT - AI API Gateway Platform
-Documentation=https://github.com/LiberSeek/BOFT
+Documentation=https://github.com/LiberSeek/BOFT-CE
 After=network.target postgresql.service redis.service
 Wants=postgresql.service redis.service
 

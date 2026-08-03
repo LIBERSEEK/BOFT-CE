@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 func (r *opsRepository) InsertSystemMetrics(ctx context.Context, input *service.OpsInsertSystemMetricsInput) error {

@@ -4,9 +4,9 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/googleapi"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/googleapi"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

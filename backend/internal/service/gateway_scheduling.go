@@ -13,11 +13,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/claude"
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/claude"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
 )
 
 // SelectAccount 选择账号（粘性会话+优先级）

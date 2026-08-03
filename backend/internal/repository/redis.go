@@ -4,7 +4,7 @@ import (
 	"crypto/tls"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 
 	"github.com/redis/go-redis/v9"
 )

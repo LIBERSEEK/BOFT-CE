@@ -9,9 +9,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/ent/userattributedefinition"
-	"github.com/LiberSeek/BOFT/ent/userattributevalue"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/userattributedefinition"
+	"github.com/LiberSeek/BOFT-CE/ent/userattributevalue"
 )
 
 // UserAttributeValue is the model entity for the UserAttributeValue schema.

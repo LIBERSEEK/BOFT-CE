@@ -8,8 +8,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/websearch"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/websearch"
 	"golang.org/x/sync/singleflight"
 )
 

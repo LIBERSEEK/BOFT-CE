@@ -11,8 +11,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/channelmonitor"
-	"github.com/LiberSeek/BOFT/ent/channelmonitorrequesttemplate"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitor"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitorrequesttemplate"
 )
 
 // ChannelMonitorRequestTemplateCreate is the builder for creating a ChannelMonitorRequestTemplate entity.

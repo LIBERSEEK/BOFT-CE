@@ -4,14 +4,14 @@ import (
 	"context"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/group"
-	"github.com/LiberSeek/BOFT/ent/predicate"
-	"github.com/LiberSeek/BOFT/ent/schema/mixins"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/ent/usersubscription"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/schema/mixins"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/usersubscription"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 type userSubscriptionRepository struct {

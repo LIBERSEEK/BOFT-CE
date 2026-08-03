@@ -6,13 +6,13 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/pkg/response"
-	middleware2 "github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/response"
+	middleware2 "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

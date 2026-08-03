@@ -8,15 +8,15 @@ package main
 
 import (
 	"context"
-	"github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/handler"
-	"github.com/LiberSeek/BOFT/internal/handler/admin"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	"github.com/LiberSeek/BOFT/internal/repository"
-	"github.com/LiberSeek/BOFT/internal/server"
-	"github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/handler"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/admin"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/repository"
+	"github.com/LiberSeek/BOFT-CE/internal/server"
+	"github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/redis/go-redis/v9"
 	"log"
 	"net/http"
@@ -26,7 +26,7 @@ import (
 
 import (
 	_ "embed"
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
 )
 
 // Injectors from wire.go:

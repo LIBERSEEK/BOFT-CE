@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
 )
 
 const (

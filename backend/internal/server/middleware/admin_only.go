@@ -1,7 +1,7 @@
 package middleware
 
 import (
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

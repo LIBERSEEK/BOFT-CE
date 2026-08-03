@@ -6,9 +6,9 @@ import (
 	"log"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/oauth"
-	"github.com/LiberSeek/BOFT/internal/pkg/openai"
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/oauth"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/openai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 )
 
 // OpenAIOAuthClient interface for OpenAI OAuth operations

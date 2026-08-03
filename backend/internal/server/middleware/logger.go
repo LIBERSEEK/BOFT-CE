@@ -3,9 +3,9 @@ package middleware
 import (
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
-	"github.com/LiberSeek/BOFT/internal/pkg/ip"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ip"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"github.com/gin-gonic/gin"
 	"go.uber.org/zap"
 )

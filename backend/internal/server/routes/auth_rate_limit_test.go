@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/handler"
-	servermiddleware "github.com/LiberSeek/BOFT/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/handler"
+	servermiddleware "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"
 	"github.com/stretchr/testify/require"

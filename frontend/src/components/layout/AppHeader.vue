@@ -155,7 +155,7 @@
 
                 <a
                   v-if="authStore.isAdmin"
-                  href="https://github.com/LiberSeek/BOFT"
+                  href="https://github.com/LiberSeek/BOFT-CE"
                   target="_blank"
                   rel="noopener noreferrer"
                   @click="closeDropdown"

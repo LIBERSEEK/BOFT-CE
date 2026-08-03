@@ -9,7 +9,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/setting"
+	"github.com/LiberSeek/BOFT-CE/ent/setting"
 )
 
 // Setting is the model entity for the Setting schema.

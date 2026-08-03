@@ -6,9 +6,9 @@ import (
 	"errors"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 // getPerformanceStats 获取 RPM 和 TPM（近5分钟平均值，可选按用户过滤）

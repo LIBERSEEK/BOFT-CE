@@ -12,10 +12,10 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/predicate"
-	"github.com/LiberSeek/BOFT/ent/promocode"
-	"github.com/LiberSeek/BOFT/ent/promocodeusage"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/promocode"
+	"github.com/LiberSeek/BOFT-CE/ent/promocodeusage"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // PromoCodeUsageQuery is the builder for querying PromoCodeUsage entities.

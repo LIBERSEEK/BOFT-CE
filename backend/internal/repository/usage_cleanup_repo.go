@@ -9,10 +9,10 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	dbusagecleanuptask "github.com/LiberSeek/BOFT/ent/usagecleanuptask"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	dbusagecleanuptask "github.com/LiberSeek/BOFT-CE/ent/usagecleanuptask"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 type usageCleanupRepository struct {

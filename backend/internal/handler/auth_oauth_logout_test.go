@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/ent/pendingauthsession"
+	"github.com/LiberSeek/BOFT-CE/ent/pendingauthsession"
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/require"
 )

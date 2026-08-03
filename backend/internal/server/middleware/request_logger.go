@@ -4,8 +4,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 	"go.uber.org/zap"

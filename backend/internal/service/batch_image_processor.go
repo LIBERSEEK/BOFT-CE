@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"go.uber.org/zap"
 )
 

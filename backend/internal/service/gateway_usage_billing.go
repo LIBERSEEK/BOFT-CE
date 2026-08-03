@@ -6,10 +6,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
 )
 
 func (s *GatewayService) getUserGroupRateMultiplier(ctx context.Context, userID, groupID int64, groupDefaultMultiplier float64) float64 {

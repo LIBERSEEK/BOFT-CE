@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/util/urlvalidator"
+	"github.com/LiberSeek/BOFT-CE/internal/util/urlvalidator"
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 	"github.com/tidwall/gjson"

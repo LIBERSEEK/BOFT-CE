@@ -11,10 +11,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/handler/quotaview"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	middleware2 "github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/quotaview"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	middleware2 "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/gin-gonic/gin"
 )
 

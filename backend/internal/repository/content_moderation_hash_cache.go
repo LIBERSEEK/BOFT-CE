@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/redis/go-redis/v9"
 )
 

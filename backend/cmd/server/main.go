@@ -15,13 +15,13 @@ import (
 	"syscall"
 	"time"
 
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/handler"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/setup"
-	"github.com/LiberSeek/BOFT/internal/web"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/handler"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/setup"
+	"github.com/LiberSeek/BOFT-CE/internal/web"
 
 	"github.com/gin-gonic/gin"
 )

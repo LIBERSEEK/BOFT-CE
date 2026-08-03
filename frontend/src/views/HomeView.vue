@@ -433,7 +433,7 @@ const isHomeContentUrl = computed(() => {
 const isDark = ref(document.documentElement.classList.contains('dark'))
 
 // GitHub URL
-const githubUrl = 'https://github.com/LiberSeek/BOFT'
+const githubUrl = 'https://github.com/LiberSeek/BOFT-CE'
 
 // Auth state
 const isAuthenticated = computed(() => authStore.isAuthenticated)

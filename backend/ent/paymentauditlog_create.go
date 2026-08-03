@@ -11,7 +11,7 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentauditlog"
 )
 
 // PaymentAuditLogCreate is the builder for creating a PaymentAuditLog entity.

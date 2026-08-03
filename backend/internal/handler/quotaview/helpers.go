@@ -5,8 +5,8 @@ package quotaview
 import (
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 // LazyZeroQuotaForResponse 按 D14 规则把过期档位归零（不写 DB）。

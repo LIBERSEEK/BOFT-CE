@@ -11,9 +11,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/announcement"
-	"github.com/LiberSeek/BOFT/ent/announcementread"
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/ent/announcement"
+	"github.com/LiberSeek/BOFT-CE/ent/announcementread"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 // AnnouncementCreate is the builder for creating a Announcement entity.

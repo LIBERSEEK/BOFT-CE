@@ -3,9 +3,9 @@ package admin
 import (
 	"strconv"
 
-	"github.com/LiberSeek/BOFT/internal/model"
-	"github.com/LiberSeek/BOFT/internal/pkg/response"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/model"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/response"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/gin-gonic/gin"
 )
 

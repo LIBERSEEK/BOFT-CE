@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 	"github.com/smartwalle/alipay/v3"
 )
 

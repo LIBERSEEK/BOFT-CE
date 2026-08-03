@@ -2,4 +2,4 @@
 
 package ent
 
-// The schema-stitching logic is generated in github.com/LiberSeek/BOFT/ent/runtime/runtime.go
+// The schema-stitching logic is generated in github.com/LiberSeek/BOFT-CE/ent/runtime/runtime.go

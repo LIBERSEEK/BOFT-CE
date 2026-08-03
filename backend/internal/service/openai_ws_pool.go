@@ -13,7 +13,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 	"golang.org/x/sync/errgroup"
 )
 

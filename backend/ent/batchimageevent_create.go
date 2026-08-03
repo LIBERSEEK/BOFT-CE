@@ -11,7 +11,7 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/batchimageevent"
+	"github.com/LiberSeek/BOFT-CE/ent/batchimageevent"
 )
 
 // BatchImageEventCreate is the builder for creating a BatchImageEvent entity.

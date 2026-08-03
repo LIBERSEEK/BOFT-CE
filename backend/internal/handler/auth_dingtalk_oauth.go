@@ -10,13 +10,13 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	dbuser "github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/internal/config"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/oauth"
-	"github.com/LiberSeek/BOFT/internal/pkg/response"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	dbuser "github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/oauth"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/response"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

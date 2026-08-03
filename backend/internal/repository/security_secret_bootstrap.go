@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/securitysecret"
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/securitysecret"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 )
 
 const (

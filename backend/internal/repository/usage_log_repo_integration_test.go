@@ -11,11 +11,11 @@ import (
 
 	"github.com/google/uuid"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 	"github.com/stretchr/testify/suite"
 )

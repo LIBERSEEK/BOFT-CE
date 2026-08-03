@@ -8,8 +8,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/idempotencyrecord"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/idempotencyrecord"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // IdempotencyRecordDelete is the builder for deleting a IdempotencyRecord entity.

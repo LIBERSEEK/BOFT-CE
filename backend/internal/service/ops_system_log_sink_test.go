@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 )
 
 func TestOpsSystemLogSink_ShouldIndex(t *testing.T) {

@@ -10,8 +10,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // AuthIdentity is the model entity for the AuthIdentity schema.

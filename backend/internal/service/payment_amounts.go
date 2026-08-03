@@ -3,7 +3,7 @@ package service
 import (
 	"math"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 	"github.com/shopspring/decimal"
 )
 

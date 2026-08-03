@@ -3,10 +3,10 @@ package routes
 import (
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/handler"
-	"github.com/LiberSeek/BOFT/internal/middleware"
-	servermiddleware "github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/handler"
+	"github.com/LiberSeek/BOFT-CE/internal/middleware"
+	servermiddleware "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 	"github.com/redis/go-redis/v9"

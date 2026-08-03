@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 )
 
 func TestNormalizeEasyPayAPIBase(t *testing.T) {

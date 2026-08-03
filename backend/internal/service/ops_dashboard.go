@@ -7,7 +7,7 @@ import (
 	"log"
 	"time"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 func (s *OpsService) GetDashboardOverview(ctx context.Context, filter *OpsDashboardFilter) (*OpsDashboardOverview, error) {

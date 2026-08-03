@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/migrations"
+	"github.com/LiberSeek/BOFT-CE/migrations"
 )
 
 // schemaMigrationsTableDDL 定义迁移记录表的 DDL。

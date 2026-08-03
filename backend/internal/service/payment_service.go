@@ -12,10 +12,10 @@ import (
 	"sync"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentproviderinstance"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	"github.com/LiberSeek/BOFT/internal/payment/provider"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentproviderinstance"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment/provider"
 )
 
 // --- Order Status Constants ---

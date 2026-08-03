@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 	"github.com/stretchr/testify/require"
 )
 

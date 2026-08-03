@@ -7,8 +7,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/redis/go-redis/v9"
 )
 

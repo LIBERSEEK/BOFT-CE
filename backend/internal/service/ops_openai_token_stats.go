@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 func (s *OpsService) GetOpenAITokenStats(ctx context.Context, filter *OpsOpenAITokenStatsFilter) (*OpsOpenAITokenStatsResponse, error) {

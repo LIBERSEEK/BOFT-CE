@@ -10,8 +10,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/ent/proxy"
+	"github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/ent/proxy"
 )
 
 // Account is the model entity for the Account schema.

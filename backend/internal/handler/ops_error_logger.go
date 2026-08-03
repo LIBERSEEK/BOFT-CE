@@ -15,10 +15,10 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
-	"github.com/LiberSeek/BOFT/internal/pkg/ip"
-	middleware2 "github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ip"
+	middleware2 "github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/gin-gonic/gin"
 )
 

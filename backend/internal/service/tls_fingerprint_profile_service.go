@@ -6,9 +6,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/model"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/pkg/tlsfingerprint"
+	"github.com/LiberSeek/BOFT-CE/internal/model"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/tlsfingerprint"
 )
 
 // TLSFingerprintProfileRepository 定义 TLS 指纹模板的数据访问接口

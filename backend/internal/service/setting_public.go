@@ -11,7 +11,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
 )
 
 func normalizeLoginAgreementMode(raw string) string {

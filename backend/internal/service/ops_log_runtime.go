@@ -8,8 +8,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"go.uber.org/zap"
 )
 

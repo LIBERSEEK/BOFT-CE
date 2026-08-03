@@ -13,8 +13,8 @@ import (
 	"time"
 	"unicode/utf8"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/util/logredact"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/util/logredact"
 )
 
 const (

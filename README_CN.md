@@ -90,7 +90,7 @@ Nginx 默认会丢弃名称中含下划线的请求头（如 `session_id`），�
 #### 安装步骤
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash
 ```
 
 脚本会自动：
@@ -140,7 +140,7 @@ sudo journalctl -u boft -f
 sudo systemctl restart boft
 
 # 卸载
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash -s -- uninstall -y
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash -s -- uninstall -y
 ```
 
 ---
@@ -163,7 +163,7 @@ curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.s
 mkdir -p boft-deploy && cd boft-deploy
 
 # 下载并运行部署准备脚本
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/docker-deploy.sh | bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/docker-deploy.sh | bash
 
 # 启动服务
 docker compose up -d
@@ -185,7 +185,7 @@ docker compose logs -f boft
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft/deploy
 
 # 2. 复制环境配置文件
@@ -336,7 +336,7 @@ rm -rf data/ postgres_data/ redis_data/
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft
 
 # 2. 安装 pnpm（如果还没有安装）
@@ -618,11 +618,11 @@ boft/
 
 ## Star History
 
-<a href="https://star-history.com/#LiberSeek/BOFT&Date">
+<a href="https://star-history.com/#LiberSeek/BOFT-CE&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
  </picture>
 </a>
 

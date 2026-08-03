@@ -10,8 +10,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/channelmonitor"
-	"github.com/LiberSeek/BOFT/ent/channelmonitorrequesttemplate"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitor"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitorrequesttemplate"
 )
 
 // ChannelMonitor is the model entity for the ChannelMonitor schema.

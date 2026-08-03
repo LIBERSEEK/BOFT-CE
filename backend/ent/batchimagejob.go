@@ -9,7 +9,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/batchimagejob"
+	"github.com/LiberSeek/BOFT-CE/ent/batchimagejob"
 )
 
 // BatchImageJob is the model entity for the BatchImageJob schema.

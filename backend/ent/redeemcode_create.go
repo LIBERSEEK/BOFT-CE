@@ -11,9 +11,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/group"
-	"github.com/LiberSeek/BOFT/ent/redeemcode"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/redeemcode"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // RedeemCodeCreate is the builder for creating a RedeemCode entity.

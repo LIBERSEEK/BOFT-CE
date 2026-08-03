@@ -1,4 +1,4 @@
-module github.com/LiberSeek/BOFT
+module github.com/LiberSeek/BOFT-CE
 
 go 1.26.4
 

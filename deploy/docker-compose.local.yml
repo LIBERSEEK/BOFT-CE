@@ -24,7 +24,7 @@ services:
   # BOFT Application
   # ===========================================================================
   boft:
-    image: liberseek/boft:latest
+    image: LiberSeek/BOFT-CE:latest
     container_name: boft
     restart: unless-stopped
     ulimits:

@@ -86,7 +86,7 @@ FROM ${ALPINE_IMAGE}
 # Labels
 LABEL maintainer="Wei-Shaw <github.com/Wei-Shaw>"
 LABEL description="BOFT - AI API Gateway Platform"
-LABEL org.opencontainers.image.source="https://github.com/LiberSeek/BOFT"
+LABEL org.opencontainers.image.source="https://github.com/LiberSeek/BOFT-CE"
 
 # Install runtime dependencies
 RUN apk add --no-cache \

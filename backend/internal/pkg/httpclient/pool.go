@@ -23,9 +23,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/proxyurl"
-	"github.com/LiberSeek/BOFT/internal/pkg/proxyutil"
-	"github.com/LiberSeek/BOFT/internal/util/urlvalidator"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/proxyurl"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/proxyutil"
+	"github.com/LiberSeek/BOFT-CE/internal/util/urlvalidator"
 )
 
 // Transport 连接池默认配置

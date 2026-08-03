@@ -3,7 +3,7 @@ package service
 import (
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ip"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ip"
 )
 
 // API Key status constants

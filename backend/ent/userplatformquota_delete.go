@@ -8,8 +8,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/predicate"
-	"github.com/LiberSeek/BOFT/ent/userplatformquota"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/userplatformquota"
 )
 
 // UserPlatformQuotaDelete is the builder for deleting a UserPlatformQuota entity.

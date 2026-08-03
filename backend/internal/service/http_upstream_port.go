@@ -3,7 +3,7 @@ package service
 import (
 	"net/http"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/tlsfingerprint"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/tlsfingerprint"
 )
 
 // HTTPUpstream 上游 HTTP 请求接口

@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/server/middleware"
 	"github.com/gin-gonic/gin"
 )
 

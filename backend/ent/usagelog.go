@@ -10,12 +10,12 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/ent/apikey"
-	"github.com/LiberSeek/BOFT/ent/group"
-	"github.com/LiberSeek/BOFT/ent/usagelog"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/ent/usersubscription"
+	"github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/ent/apikey"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/usagelog"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/usersubscription"
 )
 
 // UsageLog is the model entity for the UsageLog schema.

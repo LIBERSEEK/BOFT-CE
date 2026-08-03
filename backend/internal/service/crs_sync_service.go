@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/httpclient"
-	"github.com/LiberSeek/BOFT/internal/util/urlvalidator"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/httpclient"
+	"github.com/LiberSeek/BOFT-CE/internal/util/urlvalidator"
 )
 
 type CRSSyncService struct {

@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/model"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/model"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/redis/go-redis/v9"
 )
 

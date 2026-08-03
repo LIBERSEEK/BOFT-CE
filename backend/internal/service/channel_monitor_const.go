@@ -3,7 +3,7 @@ package service
 import (
 	"time"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 // ChannelMonitor 全局常量。

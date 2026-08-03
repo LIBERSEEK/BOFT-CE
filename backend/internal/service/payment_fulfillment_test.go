@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
-	"github.com/LiberSeek/BOFT/internal/payment"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

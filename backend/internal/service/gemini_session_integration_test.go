@@ -3,7 +3,7 @@ package service
 import (
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/antigravity"
 )
 
 // TestGeminiSessionContinuousConversation 测试连续会话的摘要链匹配

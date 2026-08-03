@@ -7,11 +7,11 @@ import (
 	"database/sql"
 	"testing"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/authidentitychannel"
-	"github.com/LiberSeek/BOFT/ent/enttest"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentitychannel"
+	"github.com/LiberSeek/BOFT-CE/ent/enttest"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 	"github.com/stretchr/testify/require"
 
 	"entgo.io/ent/dialect"

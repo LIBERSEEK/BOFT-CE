@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/proxyutil"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/proxyutil"
 	"github.com/redis/go-redis/v9"
 )
 

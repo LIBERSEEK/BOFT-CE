@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
 )
 
 var (

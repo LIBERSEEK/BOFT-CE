@@ -9,9 +9,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/announcement"
-	"github.com/LiberSeek/BOFT/ent/announcementread"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/announcement"
+	"github.com/LiberSeek/BOFT-CE/ent/announcementread"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // AnnouncementRead is the model entity for the AnnouncementRead schema.

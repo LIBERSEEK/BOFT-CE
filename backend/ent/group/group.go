@@ -8,7 +8,7 @@ import (
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 const (
@@ -242,7 +242,7 @@ func ValidColumn(column string) bool {
 // package on the initialization of the application. Therefore,
 // it should be imported in the main as follows:
 //
-//	import _ "github.com/LiberSeek/BOFT/ent/runtime"
+//	import _ "github.com/LiberSeek/BOFT-CE/ent/runtime"
 var (
 	Hooks        [1]ent.Hook
 	Interceptors [1]ent.Interceptor

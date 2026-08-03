@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 	"github.com/stretchr/testify/require"
 )
 

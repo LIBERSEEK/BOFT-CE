@@ -11,7 +11,7 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/paymentproviderinstance"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentproviderinstance"
 )
 
 // PaymentProviderInstanceCreate is the builder for creating a PaymentProviderInstance entity.

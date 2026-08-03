@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/geminicli"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/geminicli"
 )
 
 // GeminiOAuthClient performs Google OAuth token exchange/refresh for Gemini integration.

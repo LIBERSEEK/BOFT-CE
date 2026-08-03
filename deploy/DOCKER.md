@@ -10,7 +10,7 @@ docker run -d \
   -p 8080:8080 \
   -e DATABASE_URL="postgres://user:pass@host:5432/boft" \
   -e REDIS_URL="redis://host:6379" \
-  liberseek/boft:latest
+  LiberSeek/BOFT-CE:latest
 ```
 
 ## Docker Compose
@@ -20,7 +20,7 @@ version: '3.8'
 
 services:
   boft:
-    image: liberseek/boft:latest
+    image: LiberSeek/BOFT-CE:latest
     ports:
       - "8080:8080"
     environment:
@@ -72,5 +72,5 @@ volumes:
 
 ## Links
 
-- [GitHub Repository](https://github.com/LiberSeek/BOFT)
-- [Documentation](https://github.com/LiberSeek/BOFT#readme)
+- [GitHub Repository](https://github.com/LiberSeek/BOFT-CE)
+- [Documentation](https://github.com/LiberSeek/BOFT-CE#readme)

@@ -11,8 +11,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
-	"github.com/LiberSeek/BOFT/internal/pkg/openai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/openai"
 	"golang.org/x/sync/singleflight"
 )
 

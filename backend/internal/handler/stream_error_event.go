@@ -6,7 +6,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
 )

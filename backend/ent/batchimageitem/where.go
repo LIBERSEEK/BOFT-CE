@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // ID filters vertices based on their ID field.

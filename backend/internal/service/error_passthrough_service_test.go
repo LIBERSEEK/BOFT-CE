@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/model"
+	"github.com/LiberSeek/BOFT-CE/internal/model"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

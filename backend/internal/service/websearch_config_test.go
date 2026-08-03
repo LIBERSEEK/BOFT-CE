@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/websearch"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/websearch"
 	"github.com/stretchr/testify/require"
 )
 

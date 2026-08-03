@@ -3,7 +3,7 @@ package service
 import (
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 // Status constants

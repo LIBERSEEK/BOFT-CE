@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/util/logredact"
+	"github.com/LiberSeek/BOFT-CE/internal/util/logredact"
 )
 
 const (

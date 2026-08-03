@@ -11,8 +11,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/paymentproviderinstance"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentproviderinstance"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // PaymentProviderInstanceUpdate is the builder for updating PaymentProviderInstance entities.

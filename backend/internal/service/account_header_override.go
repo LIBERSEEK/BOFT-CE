@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"strings"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 
 	"golang.org/x/net/http/httpguts"
 )

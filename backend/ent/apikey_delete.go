@@ -8,8 +8,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/apikey"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/apikey"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // APIKeyDelete is the builder for deleting a APIKey entity.

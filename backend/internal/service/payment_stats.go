@@ -9,9 +9,9 @@ import (
 	"strconv"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
-	"github.com/LiberSeek/BOFT/ent/paymentorder"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentorder"
 )
 
 // --- Dashboard & Analytics ---

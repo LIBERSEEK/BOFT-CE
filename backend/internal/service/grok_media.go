@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
-	"github.com/LiberSeek/BOFT/internal/util/responseheaders"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/util/responseheaders"
 	"github.com/gin-gonic/gin"
 	"github.com/tidwall/gjson"
 	"github.com/tidwall/sjson"

@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 )
 
 // PromoCodeRepository 优惠码仓储接口

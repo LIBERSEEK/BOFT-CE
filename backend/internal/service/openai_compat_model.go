@@ -3,7 +3,7 @@ package service
 import (
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/apicompat"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/apicompat"
 )
 
 func NormalizeOpenAICompatRequestedModel(model string) string {

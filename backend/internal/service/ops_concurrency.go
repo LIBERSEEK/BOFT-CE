@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 )
 
 const (

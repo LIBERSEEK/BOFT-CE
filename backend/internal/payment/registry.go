@@ -3,7 +3,7 @@ package payment
 import (
 	"sync"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 // Registry is a thread-safe registry mapping PaymentType to Provider.

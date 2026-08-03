@@ -6,7 +6,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/ctxkey"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/ctxkey"
 )
 
 func TestPlatformFromAPIKey_NilSafe(t *testing.T) {

@@ -13,9 +13,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/announcement"
-	"github.com/LiberSeek/BOFT/ent/announcementread"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/announcement"
+	"github.com/LiberSeek/BOFT-CE/ent/announcementread"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // AnnouncementQuery is the builder for querying Announcement entities.

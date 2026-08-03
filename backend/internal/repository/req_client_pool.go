@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/proxyurl"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/proxyurl"
 
 	"github.com/imroc/req/v3"
 )

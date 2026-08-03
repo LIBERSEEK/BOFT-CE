@@ -13,11 +13,11 @@ import (
 
 	"entgo.io/ent/dialect"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
-	"github.com/LiberSeek/BOFT/ent/paymentorder"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentorder"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 // ErrOrderNotFound is returned by HandlePaymentNotification when the webhook

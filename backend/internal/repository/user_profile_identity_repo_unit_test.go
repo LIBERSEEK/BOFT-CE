@@ -6,11 +6,11 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/authidentity"
-	"github.com/LiberSeek/BOFT/ent/authidentitychannel"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentity"
+	"github.com/LiberSeek/BOFT-CE/ent/authidentitychannel"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 )
 

@@ -89,7 +89,7 @@ GitHub Releases からビルド済みバイナリをダウンロードするワ�
 #### インストール手順
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash
 ```
 
 スクリプトは以下を実行します:
@@ -139,7 +139,7 @@ sudo journalctl -u boft -f
 sudo systemctl restart boft
 
 # アンインストール
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash -s -- uninstall -y
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash -s -- uninstall -y
 ```
 
 ---
@@ -162,7 +162,7 @@ PostgreSQL と Redis のコンテナを含む Docker Compose でデプロイし�
 mkdir -p boft-deploy && cd boft-deploy
 
 # デプロイ準備スクリプトをダウンロードして実行
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/docker-deploy.sh | bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/docker-deploy.sh | bash
 
 # サービスを起動
 docker compose up -d
@@ -184,7 +184,7 @@ docker compose logs -f boft
 
 ```bash
 # 1. リポジトリをクローン
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft/deploy
 
 # 2. 環境設定ファイルをコピー
@@ -323,7 +323,7 @@ rm -rf data/ postgres_data/ redis_data/
 
 ```bash
 # 1. リポジトリをクローン
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft
 
 # 2. pnpm をインストール（未インストールの場合）
@@ -553,11 +553,11 @@ boft/
 
 ## スター履歴
 
-<a href="https://star-history.com/#LiberSeek/BOFT&Date">
+<a href="https://star-history.com/#LiberSeek/BOFT-CE&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
  </picture>
 </a>
 

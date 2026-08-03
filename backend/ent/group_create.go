@@ -11,14 +11,14 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/ent/apikey"
-	"github.com/LiberSeek/BOFT/ent/group"
-	"github.com/LiberSeek/BOFT/ent/redeemcode"
-	"github.com/LiberSeek/BOFT/ent/usagelog"
-	"github.com/LiberSeek/BOFT/ent/user"
-	"github.com/LiberSeek/BOFT/ent/usersubscription"
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/ent/apikey"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/redeemcode"
+	"github.com/LiberSeek/BOFT-CE/ent/usagelog"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/usersubscription"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 // GroupCreate is the builder for creating a Group entity.

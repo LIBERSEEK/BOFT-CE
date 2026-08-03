@@ -1,6 +1,6 @@
 package logger
 
-import "github.com/LiberSeek/BOFT/internal/config"
+import "github.com/LiberSeek/BOFT-CE/internal/config"
 
 func OptionsFromConfig(cfg config.LogConfig) InitOptions {
 	return InitOptions{

@@ -3,7 +3,7 @@ package service
 import (
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/claude"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/claude"
 
 	"github.com/stretchr/testify/require"
 )

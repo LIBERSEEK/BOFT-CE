@@ -9,7 +9,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/batchimageitem"
+	"github.com/LiberSeek/BOFT-CE/ent/batchimageitem"
 )
 
 // BatchImageItem is the model entity for the BatchImageItem schema.

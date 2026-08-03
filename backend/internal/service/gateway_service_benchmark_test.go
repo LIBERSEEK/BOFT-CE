@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 var (

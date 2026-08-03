@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/domain"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 )
 
 const (

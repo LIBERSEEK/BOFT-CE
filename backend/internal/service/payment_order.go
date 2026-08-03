@@ -11,11 +11,11 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/paymentorder"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	"github.com/LiberSeek/BOFT/internal/payment/provider"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentorder"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment/provider"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 	"github.com/shopspring/decimal"
 )
 

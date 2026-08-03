@@ -5,11 +5,11 @@ import (
 	"database/sql"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/payment"
-	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"github.com/google/wire"
 	"github.com/redis/go-redis/v9"
 )

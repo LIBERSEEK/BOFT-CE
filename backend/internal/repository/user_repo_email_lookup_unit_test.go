@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/enttest"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/enttest"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 
 	"entgo.io/ent/dialect"

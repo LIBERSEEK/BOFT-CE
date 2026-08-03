@@ -9,9 +9,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/promocode"
-	"github.com/LiberSeek/BOFT/ent/promocodeusage"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/promocode"
+	"github.com/LiberSeek/BOFT-CE/ent/promocodeusage"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // PromoCodeUsage is the model entity for the PromoCodeUsage schema.

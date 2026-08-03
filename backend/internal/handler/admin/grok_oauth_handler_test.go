@@ -14,9 +14,9 @@ import (
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/require"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/tlsfingerprint"
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/tlsfingerprint"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 type grokQuotaHandlerAccountRepo struct {

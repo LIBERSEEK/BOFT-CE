@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/claude"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/claude"
 	"github.com/tidwall/gjson"
 	"github.com/tidwall/sjson"
 )

@@ -7,8 +7,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/model"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/model"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 )
 
 // ErrorPassthroughRepository 定义错误透传规则的数据访问接口

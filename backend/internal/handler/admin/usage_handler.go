@@ -7,14 +7,14 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/handler/dto"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
-	"github.com/LiberSeek/BOFT/internal/pkg/response"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
-	"github.com/LiberSeek/BOFT/internal/server/middleware"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/dto"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/response"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/server/middleware"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

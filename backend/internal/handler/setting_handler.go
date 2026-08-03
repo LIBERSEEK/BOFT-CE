@@ -5,10 +5,10 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/handler/dto"
-	"github.com/LiberSeek/BOFT/internal/pkg/response"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/dto"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/response"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/gin-gonic/gin"
 )

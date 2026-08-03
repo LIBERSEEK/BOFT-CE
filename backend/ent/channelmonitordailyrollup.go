@@ -9,8 +9,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/channelmonitor"
-	"github.com/LiberSeek/BOFT/ent/channelmonitordailyrollup"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitor"
+	"github.com/LiberSeek/BOFT-CE/ent/channelmonitordailyrollup"
 )
 
 // ChannelMonitorDailyRollup is the model entity for the ChannelMonitorDailyRollup schema.

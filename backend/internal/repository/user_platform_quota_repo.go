@@ -7,9 +7,9 @@ import (
 	"strings"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/userplatformquota"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/userplatformquota"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
 	"github.com/lib/pq"
 )
 

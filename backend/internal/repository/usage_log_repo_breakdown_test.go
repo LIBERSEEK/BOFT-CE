@@ -5,7 +5,7 @@ package repository
 import (
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
 	"github.com/stretchr/testify/require"
 )
 

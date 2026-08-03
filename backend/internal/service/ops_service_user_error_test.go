@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"testing"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 type stubOpsRepoForUserErr struct {

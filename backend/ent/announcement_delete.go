@@ -8,8 +8,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/announcement"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/announcement"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // AnnouncementDelete is the builder for deleting a Announcement entity.

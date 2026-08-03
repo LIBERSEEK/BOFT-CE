@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 
 	"github.com/gin-gonic/gin"
 )

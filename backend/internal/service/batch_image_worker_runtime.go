@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 )
 
 type BatchImageWorkerRuntime struct {

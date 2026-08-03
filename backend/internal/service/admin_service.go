@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 )
 
 // AdminService interface defines admin management operations

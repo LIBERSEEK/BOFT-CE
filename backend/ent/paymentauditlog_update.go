@@ -10,8 +10,8 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/paymentauditlog"
-	"github.com/LiberSeek/BOFT/ent/predicate"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentauditlog"
+	"github.com/LiberSeek/BOFT-CE/ent/predicate"
 )
 
 // PaymentAuditLogUpdate is the builder for updating PaymentAuditLog entities.

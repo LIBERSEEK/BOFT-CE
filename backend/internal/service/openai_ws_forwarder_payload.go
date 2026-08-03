@@ -10,7 +10,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/openai"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/openai"
 	"github.com/gin-gonic/gin"
 	"github.com/tidwall/gjson"
 	"github.com/tidwall/sjson"

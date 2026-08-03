@@ -3,8 +3,8 @@ package schema
 import (
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/ent/schema/mixins"
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/ent/schema/mixins"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect"

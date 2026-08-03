@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"testing"
 
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/service"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 )
 

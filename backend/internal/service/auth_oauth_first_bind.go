@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

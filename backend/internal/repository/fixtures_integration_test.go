@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	dbaccount "github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/internal/service"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	dbaccount "github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/stretchr/testify/require"
 )
 

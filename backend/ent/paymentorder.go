@@ -10,8 +10,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/paymentorder"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/paymentorder"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // PaymentOrder is the model entity for the PaymentOrder schema.

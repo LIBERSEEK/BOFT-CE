@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
-	"github.com/LiberSeek/BOFT/internal/pkg/timezone"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/timezone"
 	"github.com/stretchr/testify/require"
 	"github.com/stretchr/testify/suite"
 

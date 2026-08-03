@@ -11,9 +11,9 @@ import (
 	"entgo.io/ent/dialect/sql"
 	"entgo.io/ent/dialect/sql/sqlgraph"
 	"entgo.io/ent/schema/field"
-	"github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/ent/accountgroup"
-	"github.com/LiberSeek/BOFT/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/ent/accountgroup"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
 )
 
 // AccountGroupCreate is the builder for creating a AccountGroup entity.

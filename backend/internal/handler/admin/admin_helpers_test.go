@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/handler/dto"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/dto"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/require"
 )

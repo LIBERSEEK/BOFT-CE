@@ -6,9 +6,9 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/pkg/geminicli"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/geminicli"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 
 	"github.com/imroc/req/v3"
 )

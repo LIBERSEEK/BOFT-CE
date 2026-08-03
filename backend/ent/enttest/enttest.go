@@ -5,12 +5,12 @@ package enttest
 import (
 	"context"
 
-	"github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT-CE/ent"
 	// required by schema hooks.
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
 
 	"entgo.io/ent/dialect/sql/schema"
-	"github.com/LiberSeek/BOFT/ent/migrate"
+	"github.com/LiberSeek/BOFT-CE/ent/migrate"
 )
 
 type (

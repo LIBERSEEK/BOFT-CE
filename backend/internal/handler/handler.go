@@ -1,7 +1,7 @@
 package handler
 
 import (
-	"github.com/LiberSeek/BOFT/internal/handler/admin"
+	"github.com/LiberSeek/BOFT-CE/internal/handler/admin"
 )
 
 // AdminHandlers contains all admin-related HTTP handlers

@@ -5,7 +5,7 @@ import (
 	"database/sql"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 // --- Plan Repository ---

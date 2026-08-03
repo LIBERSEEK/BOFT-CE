@@ -9,9 +9,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/account"
-	"github.com/LiberSeek/BOFT/ent/accountgroup"
-	"github.com/LiberSeek/BOFT/ent/group"
+	"github.com/LiberSeek/BOFT-CE/ent/account"
+	"github.com/LiberSeek/BOFT-CE/ent/accountgroup"
+	"github.com/LiberSeek/BOFT-CE/ent/group"
 )
 
 // AccountGroup is the model entity for the AccountGroup schema.

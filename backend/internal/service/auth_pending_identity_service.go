@@ -14,11 +14,11 @@ import (
 	"time"
 
 	"entgo.io/ent/dialect"
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	"github.com/LiberSeek/BOFT/ent/pendingauthsession"
-	dbpredicate "github.com/LiberSeek/BOFT/ent/predicate"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	"github.com/LiberSeek/BOFT-CE/ent/pendingauthsession"
+	dbpredicate "github.com/LiberSeek/BOFT-CE/ent/predicate"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
 
 	entsql "entgo.io/ent/dialect/sql"
 )

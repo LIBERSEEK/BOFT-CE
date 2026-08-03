@@ -9,7 +9,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/subscriptionplan"
+	"github.com/LiberSeek/BOFT-CE/ent/subscriptionplan"
 )
 
 // SubscriptionPlan is the model entity for the SubscriptionPlan schema.

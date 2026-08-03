@@ -9,9 +9,9 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/antigravity"
-	"github.com/LiberSeek/BOFT/internal/pkg/claude"
-	"github.com/LiberSeek/BOFT/internal/pkg/geminicli"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/antigravity"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/claude"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/geminicli"
 )
 
 const upstreamModelsBodyLimit int64 = 8 << 20

@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/oauth"
-	"github.com/LiberSeek/BOFT/internal/pkg/pagination"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/oauth"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/pagination"
 )
 
 // --- mock: ClaudeOAuthClient ---

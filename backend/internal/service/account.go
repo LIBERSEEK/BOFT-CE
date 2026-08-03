@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/domain"
-	"github.com/LiberSeek/BOFT/internal/pkg/xai"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/xai"
 )
 
 type Account struct {

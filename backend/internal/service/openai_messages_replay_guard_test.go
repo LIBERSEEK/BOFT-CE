@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/apicompat"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/apicompat"
 	"github.com/stretchr/testify/require"
 )
 

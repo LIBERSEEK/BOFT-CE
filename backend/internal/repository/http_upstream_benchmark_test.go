@@ -5,7 +5,7 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 )
 
 // httpClientSink 用于防止编译器优化掉基准测试中的赋值操作

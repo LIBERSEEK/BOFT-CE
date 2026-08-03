@@ -10,7 +10,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/tlsfingerprintprofile"
+	"github.com/LiberSeek/BOFT-CE/ent/tlsfingerprintprofile"
 )
 
 // TLSFingerprintProfile is the model entity for the TLSFingerprintProfile schema.

@@ -6,7 +6,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/ent"
+	"github.com/LiberSeek/BOFT-CE/ent"
 )
 
 // The APIKeyFunc type is an adapter to allow the use of ordinary

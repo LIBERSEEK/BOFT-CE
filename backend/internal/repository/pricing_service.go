@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/httpclient"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/httpclient"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 type pricingRemoteClient struct {

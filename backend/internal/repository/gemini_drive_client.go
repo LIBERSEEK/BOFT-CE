@@ -1,6 +1,6 @@
 package repository
 
-import "github.com/LiberSeek/BOFT/internal/pkg/geminicli"
+import "github.com/LiberSeek/BOFT-CE/internal/pkg/geminicli"
 
 // NewGeminiDriveClient creates a concrete DriveClient for Google Drive API operations.
 // Returned as geminicli.DriveClient interface for DI (Strategy A).

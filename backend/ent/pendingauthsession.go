@@ -10,9 +10,9 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/identityadoptiondecision"
-	"github.com/LiberSeek/BOFT/ent/pendingauthsession"
-	"github.com/LiberSeek/BOFT/ent/user"
+	"github.com/LiberSeek/BOFT-CE/ent/identityadoptiondecision"
+	"github.com/LiberSeek/BOFT-CE/ent/pendingauthsession"
+	"github.com/LiberSeek/BOFT-CE/ent/user"
 )
 
 // PendingAuthSession is the model entity for the PendingAuthSession schema.

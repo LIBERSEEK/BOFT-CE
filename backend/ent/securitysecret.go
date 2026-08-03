@@ -9,7 +9,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/securitysecret"
+	"github.com/LiberSeek/BOFT-CE/ent/securitysecret"
 )
 
 // SecuritySecret is the model entity for the SecuritySecret schema.

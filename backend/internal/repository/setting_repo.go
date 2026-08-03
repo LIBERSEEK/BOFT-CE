@@ -4,9 +4,9 @@ import (
 	"context"
 	"time"
 
-	"github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/setting"
-	"github.com/LiberSeek/BOFT/internal/service"
+	"github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/setting"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 type settingRepository struct {

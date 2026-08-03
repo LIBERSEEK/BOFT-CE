@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/LiberSeek/BOFT/ent/schema/mixins"
+	"github.com/LiberSeek/BOFT-CE/ent/schema/mixins"
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/entsql"

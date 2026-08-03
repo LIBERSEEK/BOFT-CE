@@ -10,7 +10,7 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/batchimageevent"
+	"github.com/LiberSeek/BOFT-CE/ent/batchimageevent"
 )
 
 // BatchImageEvent is the model entity for the BatchImageEvent schema.

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/usagestats"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/usagestats"
 )
 
 // TrendDataPoint represents a single point in trend data

@@ -7,7 +7,7 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/LiberSeek/BOFT/internal/payment"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 )
 
 func TestEasyPayQueryOrderStatusMapping(t *testing.T) {

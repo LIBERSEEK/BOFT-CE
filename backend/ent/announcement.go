@@ -10,8 +10,8 @@ import (
 
 	"entgo.io/ent"
 	"entgo.io/ent/dialect/sql"
-	"github.com/LiberSeek/BOFT/ent/announcement"
-	"github.com/LiberSeek/BOFT/internal/domain"
+	"github.com/LiberSeek/BOFT-CE/ent/announcement"
+	"github.com/LiberSeek/BOFT-CE/internal/domain"
 )
 
 // Announcement is the model entity for the Announcement schema.

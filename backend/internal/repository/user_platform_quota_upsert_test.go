@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/LiberSeek/BOFT/ent/userplatformquota"
+	"github.com/LiberSeek/BOFT-CE/ent/userplatformquota"
 	"github.com/stretchr/testify/require"
 )
 

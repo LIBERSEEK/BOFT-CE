@@ -7,10 +7,10 @@ import (
 	"log"
 	"time"
 
-	_ "github.com/LiberSeek/BOFT/ent/runtime"
-	"github.com/LiberSeek/BOFT/internal/config"
-	"github.com/LiberSeek/BOFT/internal/repository"
-	"github.com/LiberSeek/BOFT/internal/service"
+	_ "github.com/LiberSeek/BOFT-CE/ent/runtime"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/repository"
+	"github.com/LiberSeek/BOFT-CE/internal/service"
 )
 
 func main() {

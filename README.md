@@ -89,7 +89,7 @@ One-click installation script that downloads pre-built binaries from GitHub Rele
 #### Installation Steps
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash
 ```
 
 The script will:
@@ -139,7 +139,7 @@ sudo journalctl -u boft -f
 sudo systemctl restart boft
 
 # Uninstall
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/install.sh | sudo bash -s -- uninstall -y
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/install.sh | sudo bash -s -- uninstall -y
 ```
 
 ---
@@ -162,7 +162,7 @@ Use the automated deployment script for easy setup:
 mkdir -p boft-deploy && cd boft-deploy
 
 # Download and run deployment preparation script
-curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT/main/deploy/docker-deploy.sh | bash
+curl -sSL https://raw.githubusercontent.com/LiberSeek/BOFT-CE/main/deploy/docker-deploy.sh | bash
 
 # Start services
 docker compose up -d
@@ -184,7 +184,7 @@ If you prefer manual setup:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft/deploy
 
 # 2. Copy environment configuration
@@ -323,7 +323,7 @@ Build and run from source code for development or customization.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/LiberSeek/BOFT.git
+git clone https://github.com/LiberSeek/BOFT-CE.git
 cd boft
 
 # 2. Install pnpm (if not already installed)
@@ -602,11 +602,11 @@ boft/
 
 ## Star History
 
-<a href="https://star-history.com/#LiberSeek/BOFT&Date">
+<a href="https://star-history.com/#LiberSeek/BOFT-CE&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LiberSeek/BOFT-CE&type=Date" />
  </picture>
 </a>
 

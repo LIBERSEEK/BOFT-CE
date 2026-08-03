@@ -12,9 +12,9 @@ import (
 	entsql "entgo.io/ent/dialect/sql"
 	_ "modernc.org/sqlite"
 
-	dbent "github.com/LiberSeek/BOFT/ent"
-	"github.com/LiberSeek/BOFT/ent/enttest"
-	"github.com/LiberSeek/BOFT/internal/payment"
+	dbent "github.com/LiberSeek/BOFT-CE/ent"
+	"github.com/LiberSeek/BOFT-CE/ent/enttest"
+	"github.com/LiberSeek/BOFT-CE/internal/payment"
 	"github.com/stretchr/testify/require"
 )
 

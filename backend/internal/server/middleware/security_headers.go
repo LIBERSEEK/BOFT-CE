@@ -7,7 +7,7 @@ import (
 	"log"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/config"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
 	"github.com/gin-gonic/gin"
 )
 

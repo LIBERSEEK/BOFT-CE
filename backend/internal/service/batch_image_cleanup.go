@@ -7,9 +7,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/LiberSeek/BOFT/internal/config"
-	infraerrors "github.com/LiberSeek/BOFT/internal/pkg/errors"
-	"github.com/LiberSeek/BOFT/internal/pkg/logger"
+	"github.com/LiberSeek/BOFT-CE/internal/config"
+	infraerrors "github.com/LiberSeek/BOFT-CE/internal/pkg/errors"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/logger"
 	"go.uber.org/zap"
 )
 

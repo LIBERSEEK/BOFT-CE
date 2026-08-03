@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/LiberSeek/BOFT/internal/pkg/apicompat"
+	"github.com/LiberSeek/BOFT-CE/internal/pkg/apicompat"
 )
 
 const compatPromptCacheKeyPrefix = "compat_cc_"
